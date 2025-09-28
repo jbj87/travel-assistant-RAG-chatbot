@@ -1,0 +1,90 @@
+[
+  {
+    "city": "Vienna",
+    "category": "attraction",
+    "title": "Schönbrunn Palace",
+    "description": "Imperial palace and former imperial summer residence with magnificent baroque architecture, extensive gardens, and the world's oldest zoo. The palace has 1,441 rooms and offers guided tours through the state apartments.",
+    "location": "Schönbrunner Schloßstraße 47, 1130 Vienna",
+    "price_range": "€16-27",
+    "rating": 4.5,
+    "tips": "Book tickets online to skip lines. Visit early morning or late afternoon for fewer crowds. The Grand Tour includes more rooms than the Imperial Tour. Don't miss the Gloriette for panoramic city views.",
+    "best_time": "April-October for gardens, year-round for palace interior"
+  },
+  {
+    "city": "Vienna",
+    "category": "attraction",
+    "title": "St. Stephen's Cathedral",
+    "description": "Gothic cathedral and symbol of Vienna featuring stunning architecture, colorful tile roof, and panoramic views from the South Tower. The cathedral houses important religious artifacts and offers guided tours of the catacombs.",
+    "location": "Stephansplatz 3, 1010 Vienna",
+    "price_range": "Free entry, €6 for tower, €7 for catacombs",
+    "rating": 4.6,
+    "tips": "Climb the 343 steps to the South Tower for amazing views. Evening concerts are held regularly. The elevator to the North Tower is easier but offers different views. Photography inside requires a permit.",
+    "best_time": "Early morning or late afternoon to avoid crowds"
+  },
+  {
+    "city": "Vienna",
+    "category": "restaurant",
+    "title": "Figlmüller",
+    "description": "Famous traditional Viennese restaurant known for serving the city's best schnitzel since 1905. The enormous schnitzels hang over the edges of the plates and are made from veal or pork, served with potato salad and cranberry sauce.",
+    "location": "Wollzeile 5, 1010 Vienna",
+    "price_range": "€15-25",
+    "rating": 4.3,
+    "tips": "No reservations accepted, expect to wait 30-60 minutes during peak times. The schnitzel is huge - consider sharing. Try the traditional Austrian wines. Cash only at some locations.",
+    "best_time": "Lunch (11:30-14:30) or early dinner (17:00-19:00) to avoid long waits"
+  },
+  {
+    "city": "Vienna",
+    "category": "restaurant",
+    "title": "Café Central",
+    "description": "Historic coffeehouse dating from 1876, famous for its elegant interior, classical music, and traditional Viennese coffee culture. Once frequented by famous writers and intellectuals like Freud and Trotsky.",
+    "location": "Herrengasse 14, 1010 Vienna",
+    "price_range": "€8-18",
+    "rating": 4.2,
+    "tips": "Try the Sachertorte and Melange coffee. Arrive early to avoid tourist crowds. The pianist plays classical music daily. Service can be slow - embrace the Viennese coffee house culture.",
+    "best_time": "Mid-morning (10:00-11:30) or mid-afternoon (15:00-16:30)"
+  },
+  {
+    "city": "Budapest",
+    "category": "attraction",
+    "title": "Hungarian Parliament Building",
+    "description": "Stunning neo-Gothic parliament building on the Danube riverbank, one of Europe's oldest legislative buildings. Features intricate architecture, the Holy Crown of Hungary, and guided tours in multiple languages.",
+    "location": "Kossuth Lajos tér 1-3, 1055 Budapest",
+    "price_range": "€17-20",
+    "rating": 4.7,
+    "tips": "Book tours well in advance online. Bring valid ID for security. The evening illumination is spectacular - view from Buda side. Photography inside is limited. Best exterior photos from across the Danube.",
+    "best_time": "Morning tours are less crowded, evening for exterior photography"
+  },
+  {
+    "city": "Budapest",
+    "category": "attraction",
+    "title": "Széchenyi Thermal Baths",
+    "description": "Largest medicinal bath complex in Europe with 18 pools of varying temperatures, beautiful neo-baroque architecture, and therapeutic thermal waters. Popular for both relaxation and social atmosphere.",
+    "location": "Állatkerti krt. 9-11, 1146 Budapest",
+    "price_range": "€20-35",
+    "rating": 4.4,
+    "tips": "Bring flip-flops and a waterproof watch. Locker rental requires a deposit. Try the chess players in the outdoor pools. Weekdays are less crowded. Bring your own towel or rent one.",
+    "best_time": "Weekday mornings or winter evenings for a magical atmosphere"
+  },
+  {
+    "city": "Budapest",
+    "category": "restaurant",
+    "title": "Gundel",
+    "description": "Legendary fine dining restaurant established in 1894, known for traditional Hungarian cuisine with modern touches. Famous for Gundel pancakes and an extensive wine list featuring Hungarian wines.",
+    "location": "Gundel Károly út 4, 1146 Budapest",
+    "price_range": "€35-60",
+    "rating": 4.5,
+    "tips": "Reservations essential, especially for dinner. Try the tasting menu to experience multiple Hungarian specialties. Dress code is smart casual. The garden terrace is lovely in summer.",
+    "best_time": "Dinner for the full experience, lunch for better prices"
+  },
+  {
+    "city": "Budapest",
+    "category": "restaurant",
+    "title": "Frici Papa",
+    "description": "Cozy traditional Hungarian restaurant serving authentic home-style cooking in a warm, family atmosphere. Known for generous portions of goulash, schnitzel, and traditional Hungarian comfort food.",
+    "location": "Király u. 55, 1061 Budapest",
+    "price_range": "€8-15",
+    "rating": 4.6,
+    "tips": "Very popular with locals - arrive early or expect to wait. Limited English menu but staff is helpful. Try the Hungarian goulash and lángos. Cash preferred. Portions are very large.",
+    "best_time": "Lunch (12:00-14:00) or early dinner (18:00-19:30)"
+  }
+]
